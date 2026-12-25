@@ -50,7 +50,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
-    "openai": "^4.98.0",
+    "openai": "^7.80.0",
     "express": "^4.22.1",
     "express-rate-limit": "^8.7.5",
     "multer": "^2.5.0",
